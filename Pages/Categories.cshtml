@@ -1,0 +1,132 @@
+﻿@page
+@model MyApp.Namespace.CategoriesModel
+@{
+    ViewData["Title"] = "Categories";
+}
+<h2>Category List</h2>
+<hr/>
+
+<div class="container ">
+    <div class="row row-cols-4  column-gap-4 row-gap-4 ">
+        
+        <div class="col pt-2 rounded-1 " style="border:solid 1px lightgray;width:306px">
+            <img src="~/lib/categories/food.png" alt="" class="img-fluid rounded mb-5 align-content-center " style="height : 170px ;width:300px" />
+            <div class="row ps-0 pt-2 pb-2 mt-5 rounded-bottom-1 justify-content-between align-content-center " style="background-color:rgb(246,246,246) ; border-top:solid 1px lightgray">
+                <div class="col-4">
+                    <a  asp-page-handler="Food" class="fw-bold fs-3 d-flex" style="">Food</a>
+                </div>
+                <div class="col-2 pt-2">
+                    <a  asp-page-handler="Food" class="fw-bold fs-3 d-flex" style="">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="currentColor" class="bi bi-collection text-primary  " viewBox="0 0 16 16">
+                        <path d="M2.5 3.5a.5.5 0 0 1 0-1h11a.5.5 0 0 1 0 1zm2-2a.5.5 0 0 1 0-1h7a.5.5 0 0 1 0 1zM0 13a1.5 1.5 0 0 0 1.5 1.5h13A1.5 1.5 0 0 0 16 13V6a1.5 1.5 0 0 0-1.5-1.5h-13A1.5 1.5 0 0 0 0 6zm1.5.5A.5.5 0 0 1 1 13V6a.5.5 0 0 1 .5-.5h13a.5.5 0 0 1 .5.5v7a.5.5 0 0 1-.5.5z" />
+                    </svg>
+                    </a>
+                </div>
+                
+            </div>
+        </div>
+
+        <div class="col pt-2 rounded-1" style="border:solid 1px lightgray;width:306px">
+            <img src="~/lib/categories/Toys.png" alt="" class="img-fluid rounded mb-5 align-content-center" style="height : 170px ;width:300px" />
+            <div class="row ps-0 pt-2 pb-2 mt-5 rounded-bottom-1 justify-content-between align-content-center " style="background-color:rgb(246,246,246) ; border-top:solid 1px lightgray">
+                <div class="col-4">
+                    <a  asp-page-handler="Toys" class="fw-bold fs-3" style="">Toys</a>
+                </div>
+                <div class="col-2 ">
+                    <a  asp-page-handler="Toys" class="fw-bold fs-3" style="">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="currentColor" class="bi bi-collection text-primary  " viewBox="0 0 16 16">
+                        <path d="M2.5 3.5a.5.5 0 0 1 0-1h11a.5.5 0 0 1 0 1zm2-2a.5.5 0 0 1 0-1h7a.5.5 0 0 1 0 1zM0 13a1.5 1.5 0 0 0 1.5 1.5h13A1.5 1.5 0 0 0 16 13V6a1.5 1.5 0 0 0-1.5-1.5h-13A1.5 1.5 0 0 0 0 6zm1.5.5A.5.5 0 0 1 1 13V6a.5.5 0 0 1 .5-.5h13a.5.5 0 0 1 .5.5v7a.5.5 0 0 1-.5.5z" />
+                    </svg>
+                    </a>
+                </div>
+                
+            </div>
+        </div>
+
+        <div class="col pt-2 rounded-1" style="border:solid 1px lightgray;width:306px">
+            <img src="~/lib/categories/Health.png" alt="" class="img-fluid rounded mb-5 align-content-center" style="height : 170px ;width:300px" />
+            <div class="row ps-0 pt-2 pb-2 mt-5 rounded-bottom-1 justify-content-between align-content-center  " style="background-color:rgb(246,246,246) ; border-top:solid 1px lightgray">
+                <div class="col-4">
+                    <a asp-page-handler="Health" class="fw-bold fs-3" style="">Health</a>
+                </div>
+                <div class="col-2 ">
+                    <a  asp-page-handler="Health" class="fw-bold fs-3" style="">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="currentColor" class="bi bi-collection text-primary  " viewBox="0 0 16 16">
+                        <path d="M2.5 3.5a.5.5 0 0 1 0-1h11a.5.5 0 0 1 0 1zm2-2a.5.5 0 0 1 0-1h7a.5.5 0 0 1 0 1zM0 13a1.5 1.5 0 0 0 1.5 1.5h13A1.5 1.5 0 0 0 16 13V6a1.5 1.5 0 0 0-1.5-1.5h-13A1.5 1.5 0 0 0 0 6zm1.5.5A.5.5 0 0 1 1 13V6a.5.5 0 0 1 .5-.5h13a.5.5 0 0 1 .5.5v7a.5.5 0 0 1-.5.5z" />
+                    </svg>
+                    </a>
+                </div>
+                
+            </div>
+        </div>
+
+        <div class="col pt-2 rounded-1" style="border:solid 1px lightgray ;width:306px">
+            <img src="~/lib/categories/Cleaning.png" alt="" class="img-fluid rounded mb-5 align-content-center" style="height : 170px;width:300px" />
+            <div class="row ps-0 pt-2 pb-2 mt-5 rounded-bottom-1 justify-content-between align-content-center  " style="background-color:rgb(246,246,246) ; border-top:solid 1px lightgray">
+                <div class="col-4">
+                    <a  asp-page-handler="Cleaning" class="fw-bold  fs-3" style="">Cleaning</a>
+                </div>
+                <div class="col-2 ">
+                    <a  asp-page-handler="Cleaning" class="fw-bold  fs-3" style="">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="currentColor" class="bi bi-collection text-primary  " viewBox="0 0 16 16">
+                        <path d="M2.5 3.5a.5.5 0 0 1 0-1h11a.5.5 0 0 1 0 1zm2-2a.5.5 0 0 1 0-1h7a.5.5 0 0 1 0 1zM0 13a1.5 1.5 0 0 0 1.5 1.5h13A1.5 1.5 0 0 0 16 13V6a1.5 1.5 0 0 0-1.5-1.5h-13A1.5 1.5 0 0 0 0 6zm1.5.5A.5.5 0 0 1 1 13V6a.5.5 0 0 1 .5-.5h13a.5.5 0 0 1 .5.5v7a.5.5 0 0 1-.5.5z" />
+                    </svg>
+                    </a>
+                </div>
+                
+            </div>
+        </div>
+
+
+        <div class="col  pt-2 rounded-1" style="border:solid 1px lightgray;width:306px">
+            <img src="~/lib/categories/Devices.jpg" alt="" class="img-fluid rounded mb-5 align-content-center" style="height : 170px;width:300px" />
+            <div class="row ps-0 pt-2 pb-2 mt-5 rounded-bottom-1  justify-content-between align-content-center " style="background-color:rgb(246,246,246) ; border-top:solid 1px lightgray">
+                <div class="col-4">
+                    <a  asp-page-handler="Devices" class="fw-bold fs-3" style="">Devices</a>
+                </div>
+                <div class="col-2 ">
+                    <a   asp-page-handler="Devices" class="fw-bold fs-3" style="">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="currentColor" class="bi bi-collection text-primary  " viewBox="0 0 16 16">
+                        <path d="M2.5 3.5a.5.5 0 0 1 0-1h11a.5.5 0 0 1 0 1zm2-2a.5.5 0 0 1 0-1h7a.5.5 0 0 1 0 1zM0 13a1.5 1.5 0 0 0 1.5 1.5h13A1.5 1.5 0 0 0 16 13V6a1.5 1.5 0 0 0-1.5-1.5h-13A1.5 1.5 0 0 0 0 6zm1.5.5A.5.5 0 0 1 1 13V6a.5.5 0 0 1 .5-.5h13a.5.5 0 0 1 .5.5v7a.5.5 0 0 1-.5.5z" />
+                    </svg>
+                    </a>
+                </div>
+                
+            </div>
+        </div>
+
+        <div class="col pt-2  rounded-1" style="border:solid 1px lightgray ;width:306px">
+            <img src="~/lib/categories/Clothing.png" alt="" class="img-fluid rounded mb-5 align-content-center" style="height : 170px;width:300px" />
+            <div class="row ps-0 pt-2 pb-2 mt-5 rounded-bottom-1 justify-content-between align-content-center  " style="background-color:rgb(246,246,246) ; border-top:solid 1px lightgray">
+                <div class="col-4">
+                    <a  asp-page-handler="Clothing" class="fw-bold  fs-3" style="">Clothing</a>
+                </div>
+                <div class="col-2 ">
+                    <a   asp-page-handler="Clothing" class="fw-bold  fs-3" style="">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="currentColor" class="bi bi-collection text-primary  " viewBox="0 0 16 16">
+                        <path d="M2.5 3.5a.5.5 0 0 1 0-1h11a.5.5 0 0 1 0 1zm2-2a.5.5 0 0 1 0-1h7a.5.5 0 0 1 0 1zM0 13a1.5 1.5 0 0 0 1.5 1.5h13A1.5 1.5 0 0 0 16 13V6a1.5 1.5 0 0 0-1.5-1.5h-13A1.5 1.5 0 0 0 0 6zm1.5.5A.5.5 0 0 1 1 13V6a.5.5 0 0 1 .5-.5h13a.5.5 0 0 1 .5.5v7a.5.5 0 0 1-.5.5z" />
+                    </svg>
+                    </a>
+                </div>
+                
+            </div>
+        </div>
+        <div class="col pt-2 rounded-1" style="border:solid 1px lightgray; width:306px">
+            <img src="~/lib/categories/Beauty.png" alt="" class="img-fluid rounded mb-5 align-content-center" style="height : 170px ;width:300px" />
+            <div class="row ps-0 pt-2 pb-2  mt-5 rounded-bottom-1 justify-content-between align-content-center  " style="background-color:rgb(246,246,246) ; border-top:solid 1px lightgray">
+                <div class="col-4">
+                    <a  asp-page-handler="Beauty" class="fw-bold  fs-3" style="">Beauty</a>
+                </div>
+                <div class="col-2 ">
+                    <a  asp-page-handler="Beauty" class="fw-bold  fs-3" style="">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="currentColor" class="bi bi-collection text-primary  " viewBox="0 0 16 16">
+                        <path d="M2.5 3.5a.5.5 0 0 1 0-1h11a.5.5 0 0 1 0 1zm2-2a.5.5 0 0 1 0-1h7a.5.5 0 0 1 0 1zM0 13a1.5 1.5 0 0 0 1.5 1.5h13A1.5 1.5 0 0 0 16 13V6a1.5 1.5 0 0 0-1.5-1.5h-13A1.5 1.5 0 0 0 0 6zm1.5.5A.5.5 0 0 1 1 13V6a.5.5 0 0 1 .5-.5h13a.5.5 0 0 1 .5.5v7a.5.5 0 0 1-.5.5z" />
+                    </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+    </div>
+    
+</div>

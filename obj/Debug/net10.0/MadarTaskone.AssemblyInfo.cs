@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MadarTaskone")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b6c27a4fdd9c6872f9f50cb4ad06a7d6571e11b7")]
 [assembly: System.Reflection.AssemblyProductAttribute("MadarTaskone")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MadarTaskone")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
